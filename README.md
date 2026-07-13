@@ -1,3 +1,5 @@
+![Power BI](https://img.shields.io/badge/Power_BI-Analysis-yellow?logo=powerbi)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-Sheets-green?logo=microsoftexcel)
 # Food-Delivery-Dashboard
 Food Delivery Dashboard (Omato Project)
 An interactive Power BI Dashboard designed to analyze and extract actionable insights from food delivery data (Omato). This dashboard provides a comprehensive view of sales performance, customer behavior, delivery efficiency, and restaurant performance to drive data-backed decision-making.
